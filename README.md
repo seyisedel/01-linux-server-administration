@@ -1,10 +1,6 @@
 # 01-linux-server-administration
 (Portfolio project) (Ubuntu Server 24.04 LTS) (PayFlow Technologies)
 
-This will be the landing page of your repository. A recruiter or hiring manager should be able to understand the project, its objectives, architecture and completed work packages without navigating through every file.
-
-I've prepared the initial README below. It deliberately distinguishes the planned project scope from verified completion: we'll update the status and technical results using your actual lab evidence.
-:::writing{variant="document" id="62841"}
 # Linux Server Administration and Hardening
 
 A hands-on Linux system administration project simulating the deployment, configuration, management and security of a production-style application server.
