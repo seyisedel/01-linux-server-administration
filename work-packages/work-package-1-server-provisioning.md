@@ -27,8 +27,8 @@ As the assigned Linux System Administrator, I was responsible for preparing the 
 
 | Component | Configuration |
 |---|---|
-| Virtualisation | Oracle VirtualBox |
-| Operating System | Ubuntu Server 24.04 LTS |
+| Virtualisation | VMware Workstation |
+| Operating System | Ubuntu Server 26.04.1 LTS |
 | Hostname | `payflow-app-01` |
 | CPU | 2 virtual CPUs |
 | RAM | 4 GB |
@@ -43,7 +43,7 @@ As the assigned Linux System Administrator, I was responsible for preparing the 
 
 ### 5.1 Virtual Machine Creation
 
-Created a new virtual machine in Oracle VirtualBox with the name:
+Created a new virtual machine in VMware Workstation with the name:
 
 ```text
 payflow-app-01
@@ -51,11 +51,11 @@ payflow-app-01
 
 Allocated the required CPU, memory and storage resources.
 
-Configured the VM to boot from the Ubuntu Server 24.04 LTS installation ISO.
+Configured the VM to boot from the Ubuntu Server 26.04.1 LTS installation ISO.
 
 ### 5.2 Ubuntu Server Installation
 
-Installed Ubuntu Server 24.04 LTS using the installation wizard.
+Installed Ubuntu Server 26.04.1 LTS using the installation wizard.
 
 The installation included:
 
