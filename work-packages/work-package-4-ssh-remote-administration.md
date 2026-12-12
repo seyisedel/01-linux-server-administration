@@ -312,7 +312,7 @@ An existing working SSH session should remain open while a separate connection i
 | Firewall rules | `sudo ufw status verbose` | [Record result] |
 | SSH listening port | `sudo ss -tulpn \| grep :22` | [Record result] |
 | SSH configuration | `sudo sshd -t` | [Record result] |
-| Remote connection | `ssh sysadmin@192.168.56.129` | [Record result] |
+| Remote connection | `ssh sysadmin@SERVER_IP_ADDRESS` | [Record result] |
 | Key authentication | Fresh SSH connection from Windows | [Record result] |
 
 ## 7. SSH Troubleshooting Commands

@@ -309,7 +309,7 @@ hostname -I
 From Windows PowerShell, connect using:
 
 ```powershell
-ssh sysadmin@192.168.56.129
+ssh sysadmin@SERVER_IP_ADDRESS
 ```
 
 

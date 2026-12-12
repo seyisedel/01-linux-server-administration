@@ -166,7 +166,7 @@ sudo chmod 2770 /opt/payflow/application
 
 sudo chmod 2750 /opt/payflow/logs
 
-sudo chmod 2750 /opt/payflow/backups
+sudo chmod 2770 /opt/payflow/backups
 
 sudo chmod 2750 /opt/payflow/reports
 ```
