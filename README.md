@@ -197,12 +197,6 @@ The implementation progressively addresses:
 
 Secrets, passwords and private SSH keys will never be committed to this repository.
 
-## Project Status
-
-**Current focus:** Work Package 4 — SSH and Remote Server Administration.
-
-Work Packages 1–4 have been covered in the hands-on implementation sequence. Their final technical verification and supporting evidence will be documented as the lab is reviewed.
-
 ## Learning Outcomes
 
 By completing this project, I aim to demonstrate the ability to:
