@@ -58,17 +58,7 @@ As the assigned Linux System Administrator, my responsibility is to:
 
 ## Architecture
 
-flowchart TD
-    A["Windows Host Machine"] --> B["VMware Workstation"]
-    B --> C["Ubuntu 26.04.1 LTS"]
-    C --> D["Linux User and Group Management"]
-    C --> E["Nginx Web Server"]
-    C --> F["OpenSSH Remote Administration"]
-    C --> G["UFW Firewall"]
-    E --> H["PayFlow Operations Portal"]
-    A -->|"SSH from trusted host"| F
-    G --> E
-    G --> F
+![Architecture Diagram](image.png)
 
 
 ## Project Work Packages
