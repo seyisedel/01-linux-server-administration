@@ -41,35 +41,35 @@ As the assigned Linux System Administrator, my responsibility is to:
 
 | Component | Configuration |
 |---|---|
-| Operating System | Ubuntu Server 24.04 LTS |
-| Virtualisation | Oracle VirtualBox |
+| Operating System | Ubuntu 26.04.1 LTS |
+| Virtualisation | VMware Workstation |
 | Server Hostname | `payflow-app-01` |
 | CPU | 2 virtual CPUs |
-| Memory | 4 GB RAM |
+| Memory | Approximately 3.3 GiB available to Ubuntu |
 | Storage | 30 GB virtual disk |
 | Web Server | Nginx |
 | Remote Administration | OpenSSH |
 | Firewall | UFW |
 | Client Machine | Windows |
-| Network | VirtualBox NAT and Host-only networking |
+| Server IP | `192.168.56.129` |
+| Management Host IP | `192.168.56.1` |
 
-*Note: The specifications above represent the planned lab configuration. Actual configuration and verification evidence will be recorded in the individual work-package reports.*
+*Note: Hardware specifications and network configuration should reflect the actual VM configuration and observed operating system values.*
 
 ## Architecture
 
-```mermaid
 flowchart TD
-    A["Windows Host Machine"] --> B["Oracle VirtualBox"]
-    B --> C["Ubuntu Server 24.04"]
+    A["Windows Host Machine"] --> B["VMware Workstation"]
+    B --> C["Ubuntu 26.04.1 LTS"]
     C --> D["Linux User and Group Management"]
     C --> E["Nginx Web Server"]
     C --> F["OpenSSH Remote Administration"]
     C --> G["UFW Firewall"]
     E --> H["PayFlow Operations Portal"]
-    A -->|"SSH over Host-only Network"| F
+    A -->|"SSH from trusted host"| F
     G --> E
     G --> F
-```
+
 
 ## Project Work Packages
 
@@ -142,11 +142,10 @@ Key activities:
 
 [View Work Package 5 documentation](work-packages/work-package-5-linux-server-hardening.md)
 
-### Upcoming Work Packages
+## Upcoming Work Packages
 
 | Work package | Project activity |
 |---|---|
-| 5 | Linux Server Hardening and Security |
 | 6 | Server Monitoring and Maintenance |
 | 7 | Incident Management and Troubleshooting |
 | 8 | Backup and Technical Documentation |
@@ -178,13 +177,15 @@ linux-server-administration-and-hardening/
 │   ├── work-package-1-server-provisioning.md
 │   ├── work-package-2-user-access-management.md
 │   ├── work-package-3-application-deployment.md
-│   └── work-package-4-ssh-remote-administration.md
+│   ├── work-package-4-ssh-remote-administration.md
+│   └── work-package-5-linux-server-hardening.md
 │
 ├── screenshots/
 │   ├── work-package-1/
 │   ├── work-package-2/
 │   ├── work-package-3/
-│   └── work-package-4/
+│   ├── work-package-4/
+│   └── work-package-5/
 │
 └── scripts/
 ```
