@@ -122,6 +122,26 @@ Key activities:
 - Apply basic SSH security settings.
 - Validate SSH configuration and troubleshoot connectivity.
 
+### Work Package 5: Linux Server Hardening and Security
+
+**Status:** Completed
+
+Implemented foundational security controls on the Ubuntu application server.
+
+Key activities:
+- Hardened SSH authentication and disabled root login.
+- Enforced SSH public-key authentication.
+- Disabled unnecessary services including CUPS and Avahi.
+- Removed the WSDD network discovery package.
+- Configured UFW to restrict SSH access to a trusted management host.
+- Verified automatic security updates.
+- Reviewed listening ports and system service health.
+- Confirmed continued Nginx application availability.
+
+**Validation:** SSH security configuration verified, firewall restrictions tested, no failed systemd services reported, and Nginx returned HTTP 200 OK.
+
+[View Work Package 5 documentation](work-packages/work-package-5-linux-server-hardening.md)
+
 ### Upcoming Work Packages
 
 | Work package | Project activity |
